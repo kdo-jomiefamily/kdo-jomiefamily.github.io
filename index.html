@@ -56,6 +56,29 @@ button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:12px}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
 
+/* ---- Christmas skin: from 1 December to 6 January, can be switched off in "Mon profil" ---- */
+.xmas .band{position:relative;background:
+  radial-gradient(circle at 6% 18%, rgba(255,255,255,.5) 0 2px, transparent 3px),
+  radial-gradient(circle at 18% 62%, rgba(255,255,255,.35) 0 1.5px, transparent 2.5px),
+  radial-gradient(circle at 41% 26%, rgba(255,255,255,.45) 0 2px, transparent 3px),
+  radial-gradient(circle at 63% 70%, rgba(255,255,255,.3) 0 1.5px, transparent 2.5px),
+  radial-gradient(circle at 79% 14%, rgba(255,255,255,.5) 0 2.5px, transparent 3.5px),
+  radial-gradient(circle at 94% 55%, rgba(255,255,255,.35) 0 1.5px, transparent 2.5px),
+  linear-gradient(180deg, #A8123F 0%, var(--brand) 85%)}
+.xmas .band-in{position:relative;z-index:1;padding-top:24px;padding-bottom:30px}
+.xmas .band::before,.xmas .band::after{content:'';position:absolute;left:30px;right:30px;bottom:6px;height:26px;background-repeat:repeat-x;background-size:96px 26px;pointer-events:none;z-index:1}
+.xmas .band::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='26' viewBox='0 0 96 26'%3E%3Cpath d='M0 5 Q24 15 48 5 Q72 15 96 5' stroke='%233a1426' stroke-width='1.6' fill='none'/%3E%3Crect x='10' y='7.5' width='4' height='3.5' rx='1' fill='%233a1426'/%3E%3Cellipse cx='12' cy='14.5' rx='3.6' ry='5' fill='%23FFC83D'/%3E%3Cellipse cx='10.9' cy='13.1' rx='1' ry='1.6' fill='%23fff' opacity='.7'/%3E%3Crect x='58' y='7.5' width='4' height='3.5' rx='1' fill='%233a1426'/%3E%3Cellipse cx='60' cy='14.5' rx='3.6' ry='5' fill='%233DDC84'/%3E%3Cellipse cx='58.9' cy='13.1' rx='1' ry='1.6' fill='%23fff' opacity='.7'/%3E%3C/svg%3E")}
+.xmas .band::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='26' viewBox='0 0 96 26'%3E%3Crect x='34' y='7.5' width='4' height='3.5' rx='1' fill='%233a1426'/%3E%3Cellipse cx='36' cy='14.5' rx='3.6' ry='5' fill='%23FFFFFF'/%3E%3Cellipse cx='34.9' cy='13.1' rx='1' ry='1.6' fill='%23fff' opacity='.7'/%3E%3Crect x='82' y='7.5' width='4' height='3.5' rx='1' fill='%233a1426'/%3E%3Cellipse cx='84' cy='14.5' rx='3.6' ry='5' fill='%237FD3FF'/%3E%3Cellipse cx='82.9' cy='13.1' rx='1' ry='1.6' fill='%23fff' opacity='.7'/%3E%3C/svg%3E");animation:xblink 1.6s steps(2, jump-none) infinite}
+@keyframes xblink{50%{opacity:.15}}
+.xmas .logo>span:first-child{position:relative}
+.xmas .logo>span:first-child::before{content:'';position:absolute;left:-7px;top:-13px;width:38px;height:29px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 36'%3E%3Cpath d='M6 28 Q10 4 40 8 Q30 12 34 28 Z' fill='%23E63946'/%3E%3Cpath d='M12 22 Q16 9 30 10' stroke='%23fff' stroke-width='2' opacity='.3' fill='none' stroke-linecap='round'/%3E%3Crect x='2' y='25' width='36' height='9' rx='4.5' fill='%23fff'/%3E%3Ccircle cx='40' cy='8' r='5' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/contain;transform:rotate(-20deg);filter:drop-shadow(0 2px 0 rgba(90,10,40,.35))}
+.xmas body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg stroke='rgba(219,32,88,.09)' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cpath d='M30 22v16M22 30h16M24.5 24.5l11 11M35.5 24.5l-11 11'/%3E%3Cpath d='M88 78v12M82 84h12M84 80l8 8M92 80l-8 8'/%3E%3C/g%3E%3Ccircle cx='90' cy='26' r='2' fill='rgba(219,32,88,.08)'/%3E%3Ccircle cx='26' cy='92' r='1.6' fill='rgba(219,32,88,.08)'/%3E%3C/svg%3E");background-size:120px 120px}
+@media (prefers-color-scheme: dark){:root.xmas:not([data-theme="light"]) body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg stroke='rgba(255,255,255,.06)' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cpath d='M30 22v16M22 30h16M24.5 24.5l11 11M35.5 24.5l-11 11'/%3E%3Cpath d='M88 78v12M82 84h12M84 80l8 8M92 80l-8 8'/%3E%3C/g%3E%3Ccircle cx='90' cy='26' r='2' fill='rgba(255,255,255,.05)'/%3E%3Ccircle cx='26' cy='92' r='1.6' fill='rgba(255,255,255,.05)'/%3E%3C/svg%3E")}}
+:root.xmas[data-theme="dark"] body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg stroke='rgba(255,255,255,.06)' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cpath d='M30 22v16M22 30h16M24.5 24.5l11 11M35.5 24.5l-11 11'/%3E%3Cpath d='M88 78v12M82 84h12M84 80l8 8M92 80l-8 8'/%3E%3C/g%3E%3Ccircle cx='90' cy='26' r='2' fill='rgba(255,255,255,.05)'/%3E%3Ccircle cx='26' cy='92' r='1.6' fill='rgba(255,255,255,.05)'/%3E%3C/svg%3E")}
+.snow{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
+.snow i{position:absolute;top:-10px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);animation:snowfall var(--t) linear var(--d) infinite}
+@keyframes snowfall{to{transform:translate3d(var(--dx), 340px, 0)}}
+@media (prefers-reduced-motion: reduce){.snow{display:none}.xmas .band::before{animation:none}}
 /* Pink band */
 .band{background:
   radial-gradient(circle at 8% 30%, rgba(255,255,255,.22) 0 5px, transparent 6px),
@@ -78,6 +101,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .who:hover{background:rgba(255,255,255,.28)}
 .invite{display:inline-flex;align-items:center;gap:7px;background:#fff;color:var(--brand-deep);border:0;border-radius:999px;padding:8px 14px;font-weight:900;font-size:13px;box-shadow:0 3px 0 rgba(120,10,50,.25);margin-right:6px;transition:transform .15s}
 .invite:hover{transform:translateY(-1px)}
+.steps{margin:6px 0 4px;padding-left:22px;display:flex;flex-direction:column;gap:8px;line-height:1.45}
+.steps li::marker{font-weight:900;color:var(--name)}
+.steps .si{width:18px;height:18px;vertical-align:-3px;fill:none;stroke:var(--link);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn.big-inst{width:100%;justify-content:center;font-size:17px;padding:14px 18px;margin-top:6px}
+.other-dev{margin-top:16px;border-top:1.5px solid var(--line);padding-top:12px}
+.other-dev summary{font-weight:900;cursor:pointer;color:var(--ink)}
+.other-dev h4{margin:14px 0 2px;font-size:14px;color:var(--ink)}
 .invite svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:560px){.invite span{display:none}.invite{padding:8px 10px}.whoami .lbl{display:none}}
 .caret{width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-3px);margin-left:2px}
@@ -430,6 +460,7 @@ button.h-ring{cursor:pointer}
 .notif{display:flex;align-items:center;gap:12px;margin-top:10px;padding:12px 14px;border-radius:16px;background:var(--surface-2);color:var(--ink);font-size:14px;font-weight:700}
 .notif span{flex:1}
 #pnotif .notif{margin-top:18px}
+.xmas-field{margin-top:12px}
 #payw .field{margin-top:16px}
 #payw .people{margin-top:8px}
 .acc-btn{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--brand-deep);border:0;border-radius:999px;padding:8px 12px;font-weight:900;font-size:13px;box-shadow:0 3px 0 rgba(120,10,50,.25);margin-right:6px}
@@ -624,11 +655,11 @@ const KINDS = [['bebe','Bébé'],['enfant','Enfant'],['ado','Ado'],['adulte','Ad
 const HAIR_STYLES = [['court','Court'],['rase','Rasé'],['houppe','Houppe'],['meche','Mèche'],['long','Long'],['ondule','Ondulé'],['carre','Carré'],['frange','Frange'],['queue','Queue de cheval'],['couettes','Couettes'],['chignon','Chignon'],['macarons','Macarons'],['boucles','Bouclés'],['afro','Afro'],['tresses','Tresses'],['locks','Locks'],['crete','Crête'],['degarni','Dégarni'],['touffe','Petite mèche'],['chauve','Chauve']];
 const BEARDS = [['aucune','Aucune'],['moustache','Moustache'],['courte','Barbe courte'],['longue','Grande barbe']];
 const EMOS = [['joyeux','Joyeux'],['rieur','Mort de rire'],['clin',"Clin d'œil"],['surpris','Surpris'],['amoureux','Amoureux'],['cool','Cool'],['endormi','Endormi'],['boudeur','Boudeur']];
-const HATS = [['aucun','Aucun',[]],['noel','Bonnet de Noël',['noel']],['renne','Bois de renne',['noel']],['sorciere','Chapeau de sorcière',['halloween']],['pompon','Bonnet à pompon',['hiver']],['beret','Béret',['automne']],['lapin','Oreilles de lapin',['printemps']],['fleurs','Couronne de fleurs',['printemps','ete']],['paille','Chapeau de paille',['ete']],['casquette','Casquette',['ete']],['fete','Chapeau de fête',['fete']],['couronne','Couronne',['fete']]];
-const GLASSES = [['aucune','Aucune',[]],['rondes','Rondes',[]],['carrees','Carrées',[]],['soleil','Soleil',['ete']],['coeur','Cœurs',['fete']],['etoiles','Étoiles',['fete','noel']],['3d','Lunettes 3D',[]],['monocle','Monocle',[]]];
-const ACCS = [['aucun','Aucun',[]],['echarpe','Écharpe',['hiver','automne']],['tasse','Chocolat chaud',['hiver','automne']],['citrouille','Citrouille',['halloween','automne']],['sucre',"Sucre d'orge",['noel']],['cadeau','Cadeau',['fete','noel']],['ballon','Ballon',['fete']],['noeud','Nœud papillon',['fete']],['collier','Collier de fleurs',['ete']],['glace','Glace',['ete']],['appareil','Appareil photo',['ete']]];
+const HATS = [['aucun','Aucun',[]],['noel','Bonnet de Noël',['noel']],['renne','Bois de renne',['noel']],['lutin','Bonnet de lutin',['noel']],['houx','Couronne de houx',['noel']],['cacheoreilles','Cache-oreilles',['noel','hiver']],['etoile','Étoile de sapin',['noel']],['sorciere','Chapeau de sorcière',['halloween']],['pompon','Bonnet à pompon',['hiver']],['beret','Béret',['automne']],['lapin','Oreilles de lapin',['printemps']],['fleurs','Couronne de fleurs',['printemps','ete']],['paille','Chapeau de paille',['ete']],['casquette','Casquette',['ete']],['fete','Chapeau de fête',['fete']],['couronne','Couronne',['fete']]];
+const GLASSES = [['aucune','Aucune',[]],['rondes','Rondes',[]],['carrees','Carrées',[]],['soleil','Soleil',['ete']],['coeur','Cœurs',['fete']],['etoiles','Étoiles',['fete','noel']],['sapins','Sapins',['noel']],['flocons','Flocons',['noel','hiver']],['rudolph','Nez de renne',['noel']],['3d','Lunettes 3D',[]],['monocle','Monocle',[]]];
+const ACCS = [['aucun','Aucun',[]],['echarpe','Écharpe',['hiver','automne']],['tasse','Chocolat chaud',['hiver','automne']],['citrouille','Citrouille',['halloween','automne']],['sucre',"Sucre d'orge",['noel']],['cadeau','Cadeau',['fete','noel']],['guirlande','Guirlande lumineuse',['noel']],['pull','Pull de Noël',['noel','hiver']],['boule','Boule de Noël',['noel']],['bonhomme','Bonhomme de neige',['noel','hiver']],['biscuit',"Biscuit pain d'épices",['noel']],['chaussette','Chaussette de Noël',['noel']],['ballon','Ballon',['fete']],['noeud','Nœud papillon',['fete']],['collier','Collier de fleurs',['ete']],['glace','Glace',['ete']],['appareil','Appareil photo',['ete']]];
 const MOMENT_LABEL = { halloween:'Halloween', noel:'Noël', hiver:'Hiver', printemps:'Printemps', ete:'Été', automne:'Automne', fete:'Fête' };
-const TALL_HATS = ['noel','sorciere','fete','lapin','renne','couronne'];
+const TALL_HATS = ['noel','sorciere','fete','lapin','renne','couronne','lutin','etoile'];
 const THUMB_PALETTES = [['#FF3D6E','#FFB627'],['#FF7A9C','#8E5BFF'],['#FF3D6E','#FF8A3D'],['#C23BD4','#FF3D6E'],['#FFB627','#FF6B6B'],['#17B48A','#4D7CFE']];
 const AV_DEFAULT = { kind:'adulte', skin:SKINS[1], hair:'court', hairColor:HAIRS[1], beard:'aucune', shirt:SHIRTS[0], coat:COATS[0], bg:BGS[0], emo:'joyeux', hat:'aucun', glasses:'aucune', acc:'aucun' };
 
@@ -644,6 +675,7 @@ function momentsFor(date) {
   return t;
 }
 const NOW = momentsFor(new Date());
+const XMAS_SEASON = NOW.includes('noel');
 
 // ================= Helpers =================
 const $ = s => document.querySelector(s);
@@ -831,6 +863,32 @@ function hatSVG(h, cx, hb, top, R) {
       const ant = sgn => `<path d="M${cx+sgn*R*.45} ${top+5} L${cx+sgn*R*.7} ${top-R*.6} M${cx+sgn*R*.62} ${top-R*.35} L${cx+sgn*R*.98} ${top-R*.45} M${cx+sgn*R*.67} ${top-R*.5} L${cx+sgn*R*.45} ${top-R*.82}" stroke="#8B5A2B" stroke-width="4" stroke-linecap="round" fill="none"/>`;
       return ant(-1) + ant(1) + `<path d="M${cx-R-1} ${hb+2} A${R+1} ${R*.9} 0 0 1 ${cx+R+1} ${hb+2}" stroke="#E63946" stroke-width="3.5" fill="none"/>`;
     }
+    // Christmas: green elf hat with a bell, red zigzag band
+    case 'lutin': {
+      const x0 = cx - R - 3, w = 2 * R + 6, n = 8;
+      let zig = `M${x0} ${hb-1}`;
+      for (let i = 1; i <= n; i++) zig += ` L${(x0 + w * (i - .5) / n).toFixed(1)} ${hb-7} L${(x0 + w * i / n).toFixed(1)} ${hb-1}`;
+      const tx = cx + R * 1.2, ty = top - R * .55;
+      return `<path d="M${cx-R+1} ${hb} Q${cx-R*.15} ${top-R*1.25} ${tx} ${ty} Q${cx+R*.55} ${top-R*.1} ${cx+R-1} ${hb} Z" fill="#1E8C4E"/><path d="M${cx-R*.35} ${hb-7} Q${cx} ${top-R*.7} ${cx+R*.7} ${top-R*.62}" stroke="#fff" stroke-width="3" opacity=".22" fill="none" stroke-linecap="round"/><rect x="${x0}" y="${hb-8}" width="${w}" height="12" rx="5" fill="#D62839"/><path d="${zig} L${x0+w} ${hb+4} L${x0} ${hb+4} Z" fill="#fff" opacity=".9"/><g class="a-twinkle"><circle cx="${tx}" cy="${ty}" r="5.5" fill="#FFC83D" stroke="#E0A21B" stroke-width="1.4"/><path d="M${tx-2.5} ${ty+1.5} h5" stroke="#8a5a00" stroke-width="1.3" stroke-linecap="round"/></g>`;
+    }
+    // Christmas: holly crown, dark leaves and red berries
+    case 'houx': {
+      const leaf = (x, y, a) => `<path transform="rotate(${a} ${x} ${y})" d="M${x-9} ${y} Q${x-6} ${y-3} ${x-4.5} ${y-1} Q${x-2} ${y-5} ${x} ${y-2} Q${x+2} ${y-5} ${x+4.5} ${y-1} Q${x+6} ${y-3} ${x+9} ${y} Q${x+6} ${y+3} ${x+4.5} ${y+1} Q${x+2} ${y+5} ${x} ${y+2} Q${x-2} ${y+5} ${x-4.5} ${y+1} Q${x-6} ${y+3} ${x-9} ${y} Z" fill="#1E7A4C" stroke="#145C38" stroke-width="1"/>`;
+      const berries = (x, y) => `<circle cx="${x-2.6}" cy="${y}" r="3" fill="#E63946"/><circle cx="${x+2.6}" cy="${y}" r="3" fill="#E63946"/><circle cx="${x}" cy="${y-3.6}" r="3" fill="#D62839"/><circle cx="${x-3.4}" cy="${y-1}" r="1" fill="#fff" opacity=".7"/>`;
+      return `<path d="M${cx-R-1} ${hb+2} A${R+1} ${R*.9} 0 0 1 ${cx+R+1} ${hb+2}" stroke="#145C38" stroke-width="3" fill="none"/>`
+        + leaf(cx - R * .55, hb - R * .35, -30) + leaf(cx + R * .55, hb - R * .35, 30) + leaf(cx - 7, top + 2, -12) + leaf(cx + 7, top + 2, 12)
+        + berries(cx, top + 1) + berries(cx - R * .85, hb - 1) + berries(cx + R * .85, hb - 1);
+    }
+    // Christmas: fluffy earmuffs on a red band
+    case 'cacheoreilles': {
+      const ey = hb + R * .7, fluff = x => [[0, 0], [-3.5, -3], [3.5, -3], [-3.5, 3], [3.5, 3], [0, -4.5], [0, 4.5]].map(([dx, dy]) => `<circle cx="${(x+dx).toFixed(1)}" cy="${(ey+dy).toFixed(1)}" r="5.2" fill="#fff"/>`).join('') + `<circle cx="${x}" cy="${ey}" r="4.5" fill="#FFE3EB"/>`;
+      return `<path d="M${cx-R-2} ${ey-2} Q${cx-R} ${top-R*.55} ${cx} ${top-R*.5} Q${cx+R} ${top-R*.55} ${cx+R+2} ${ey-2}" stroke="#D62839" stroke-width="5" fill="none" stroke-linecap="round"/>` + fluff(cx - R - 2) + fluff(cx + R + 2);
+    }
+    // Christmas: the star from the top of the tree, on a headband
+    case 'etoile': {
+      const sy = top - R * .78;
+      return `<path d="M${cx-R-1} ${hb+2} A${R+1} ${R*.9} 0 0 1 ${cx+R+1} ${hb+2}" stroke="#E0A21B" stroke-width="3.2" fill="none"/><path d="M${cx} ${top+1} Q${cx-4} ${top-R*.2} ${cx} ${sy+R*.3}" stroke="#E0A21B" stroke-width="2.2" fill="none"/><g class="a-twinkle"><circle cx="${cx}" cy="${sy}" r="${R*.62}" fill="#FFE08A" opacity=".35"/></g><path d="${starPath(cx, sy, R*.46)}" fill="#FFC83D" stroke="#E0A21B" stroke-width="1.8" stroke-linejoin="round"/><path d="M${cx-R*.12} ${sy-R*.12} l${R*.1} -${R*.08}" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/>`;
+    }
     case 'sorciere': return `<ellipse cx="${cx}" cy="${hb}" rx="${R+13}" ry="5.5" fill="#3b2550"/><path d="M${cx-R*.68} ${hb-1} Q${cx-R*.3} ${top-R*.5} ${cx+R*.55} ${top-R*1.3} Q${cx+R*.25} ${top-R*.4} ${cx+R*.68} ${hb-1} Z" fill="#4a2f66"/><path d="M${cx-R*.66} ${hb-7} h${R*1.32} v5 h-${R*1.32} Z" fill="#FF8A1F"/><rect x="${cx-3}" y="${hb-7.5}" width="6" height="6" rx="1" fill="none" stroke="#FFD43B" stroke-width="1.6"/>`;
     case 'pompon': return `<path d="M${cx-R-2} ${hb+3} Q${cx-R-2} ${top-R*.35} ${cx} ${top-R*.38} Q${cx+R+2} ${top-R*.35} ${cx+R+2} ${hb+3} Z" fill="#4D7CFE"/><path d="M${cx-R*.4} ${top-R*.1} L${cx-R*.3} ${hb-4} M${cx} ${top-R*.3} V${hb-4} M${cx+R*.4} ${top-R*.1} L${cx+R*.3} ${hb-4}" stroke="#3561E0" stroke-width="2"/><rect x="${cx-R-3}" y="${hb-4}" width="${2*R+6}" height="10" rx="5" fill="#3561E0"/><circle cx="${cx}" cy="${top-R*.4}" r="7" fill="#fff"/>`;
     case 'beret': return `<ellipse cx="${cx-3}" cy="${hb-5}" rx="${R+5}" ry="9" fill="#9B2242" transform="rotate(-10 ${cx} ${hb})"/><circle cx="${cx-2}" cy="${hb-14}" r="2.6" fill="#9B2242"/>`;
@@ -855,7 +913,7 @@ function hatSVG(h, cx, hb, top, R) {
   return '';
 }
 
-function glassesSVG(gl, xl, xr, y, s, half) {
+function glassesSVG(gl, xl, xr, y, s, half, noseY = y + 7.5) {
   const fr = '#2a1d33';
   const temples = (w, c = fr) => `<path d="M${xl-w} ${y-1} L${60-half} ${y-3} M${xr+w} ${y-1} L${60+half} ${y-3}" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`;
   const bridge = (w, c = fr) => `<path d="M${xl+w} ${y-1.5} Q60 ${y-4} ${xr-w} ${y-1.5}" stroke="${c}" stroke-width="2.2" fill="none"/>`;
@@ -866,6 +924,18 @@ function glassesSVG(gl, xl, xr, y, s, half) {
     case 'coeur': return temples(8 * s, '#C21E4E') + [xl, xr].map(x => `<path d="${heartPath(x, y+1, 1.45*s)}" fill="#FF3D6E" fill-opacity=".82" stroke="#C21E4E" stroke-width="1.8"/>`).join('') + bridge(7, '#C21E4E');
     case 'etoiles': return temples(8 * s, '#E0A21B') + [xl, xr].map(x => `<path d="${starPath(x, y, 9.5*s)}" fill="#FFC83D" fill-opacity=".92" stroke="#E0A21B" stroke-width="1.6" stroke-linejoin="round"/>`).join('') + bridge(6, '#E0A21B');
     case '3d': { const w = 8.4 * s, h = 6 * s; return temples(w, '#f5f5f5') + [xl, xr].map((x, i) => `<rect x="${x-w}" y="${y-h}" width="${2*w}" height="${2*h}" rx="2" fill="${i ? '#40C4FF' : '#FF4D5E'}" fill-opacity=".78" stroke="#f5f5f5" stroke-width="2.6"/>`).join('') + bridge(w, '#f5f5f5'); }
+    // Christmas: little fir-tree frames with baubles
+    case 'sapins': {
+      const tree = x => { const w = 9 * s, h = 9 * s; return `<path d="M${x} ${y-h} L${x+w*.62} ${y-h*.15} L${x+w*.38} ${y-h*.15} L${x+w} ${y+h*.75} L${x-w} ${y+h*.75} L${x-w*.38} ${y-h*.15} L${x-w*.62} ${y-h*.15} Z" fill="#2FA866" fill-opacity=".85" stroke="#145C38" stroke-width="1.8" stroke-linejoin="round"/><circle cx="${x-w*.4}" cy="${y+h*.35}" r="1.7" fill="#E63946"/><circle cx="${x+w*.35}" cy="${y+h*.1}" r="1.7" fill="#FFC83D"/><path d="${starPath(x, y-h, 3.2)}" fill="#FFC83D"/>`; };
+      return temples(8 * s, '#145C38') + tree(xl) + tree(xr) + bridge(5, '#145C38');
+    }
+    // Christmas: icy round lenses with a snowflake rim
+    case 'flocons': {
+      const r = 7.8 * s, flake = x => { let d = ''; for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3, x1 = x + Math.cos(a) * r, y1 = y + Math.sin(a) * r, x2 = x + Math.cos(a) * (r + 3.6), y2 = y + Math.sin(a) * (r + 3.6); d += `M${x1.toFixed(1)} ${y1.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)} `; } return `<circle cx="${x}" cy="${y}" r="${r}" fill="#BDE7FF" fill-opacity=".45" stroke="#7CC4F2" stroke-width="2.2"/><path d="${d}" stroke="#7CC4F2" stroke-width="1.8" stroke-linecap="round"/>`; };
+      return temples(r, '#7CC4F2') + flake(xl) + flake(xr) + bridge(r, '#7CC4F2');
+    }
+    // Christmas: Rudolph's shiny red nose
+    case 'rudolph': { const r = 5.4 * s; return `<circle cx="60" cy="${noseY}" r="${r+3}" fill="#FF4D5E" opacity=".25" class="a-twinkle"/><circle cx="60" cy="${noseY}" r="${r}" fill="#E63946"/><ellipse cx="${60-r*.35}" cy="${noseY-r*.4}" rx="${r*.35}" ry="${r*.22}" fill="#fff" opacity=".7"/>`; }
     case 'monocle': { const r = 8 * s; return `<circle cx="${xr}" cy="${y}" r="${r}" fill="#fff" fill-opacity=".18" stroke="#C9A227" stroke-width="2.2"/><path d="M${xr+r*.7} ${y+r*.7} Q${xr+12} ${y+20} ${xr+6} ${y+34}" stroke="#C9A227" stroke-width="1.2" fill="none"/>`; }
   }
   return '';
@@ -880,6 +950,18 @@ function neckAccSVG(acc, ny, W) {
       for (let i = 0; i <= 6; i++) { const t = i / 6 * 2 - 1, x = 60 + t * W * 1.05, y = ny + 4 + (1 - t * t) * 8; s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.8" fill="${cols[i % 4]}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.3" fill="#fff"/>`; }
       return s;
     }
+    // Christmas: a string of fairy lights that twinkle
+    case 'guirlande': {
+      const cols = ['#FFC83D', '#E63946', '#4D7CFE', '#2FA866'];
+      const pt = t => [60 + t * W * 1.08, ny + 4 + (1 - t * t) * 9];
+      let wire = '', bulbs = '';
+      for (let i = 0; i <= 20; i++) { const [x, y] = pt(i / 20 * 2 - 1); wire += `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)} `; }
+      for (let i = 0; i <= 6; i++) {
+        const [x, y] = pt(i / 6 * 2 - 1), c = cols[i % 4];
+        bulbs += `<g class="${i % 2 ? 'a-twinkle' : ''}"><circle cx="${x.toFixed(1)}" cy="${(y+4).toFixed(1)}" r="5.5" fill="${c}" opacity=".3"/><ellipse cx="${x.toFixed(1)}" cy="${(y+4).toFixed(1)}" rx="2.8" ry="3.8" fill="${c}"/></g><rect x="${(x-1.8).toFixed(1)}" y="${(y-.5).toFixed(1)}" width="3.6" height="2.6" rx=".8" fill="#2E2B3A"/>`;
+      }
+      return `<path d="${wire}" stroke="#2E2B3A" stroke-width="1.4" fill="none"/>` + bulbs;
+    }
     case 'appareil': return `<path d="M${60-W*.6} ${ny+2} L50 98 M${60+W*.6} ${ny+2} L70 98" stroke="#2E2B3A" stroke-width="2.2" fill="none"/>`;
   }
   return '';
@@ -890,6 +972,14 @@ function holdAccSVG(acc) {
     case 'citrouille': return `<ellipse cx="60" cy="106" rx="15" ry="11" fill="#F7801F"/><ellipse cx="52" cy="106" rx="8" ry="10.5" fill="#FF922B"/><ellipse cx="68" cy="106" rx="8" ry="10.5" fill="#FF922B"/><ellipse cx="60" cy="106" rx="6" ry="11" fill="#FFA94D"/><rect x="58.5" y="92" width="3.5" height="6" rx="1.5" fill="#4C7A2E"/><path d="M52 103 l3 -3 l3 3 Z M62 103 l3 -3 l3 3 Z" fill="#5a2a0a"/><path d="M52 109 Q60 115 68 109 Q60 112 52 109 Z" fill="#5a2a0a"/>`;
     case 'sucre': return `<path d="M90 116 V86 Q90 77 97 77 Q104 77 104 86" stroke="#fff" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M90 116 V86 Q90 77 97 77 Q104 77 104 86" stroke="#E63946" stroke-width="6.5" stroke-dasharray="4 4" fill="none"/>`;
     case 'cadeau': return `<rect x="47" y="97" width="26" height="20" rx="3" fill="#FF3D6E"/><rect x="45" y="93" width="30" height="7" rx="2.5" fill="#FF5C86"/><rect x="57.5" y="93" width="5" height="24" fill="#FFC83D"/><path d="M60 93 C54 84 47 88 52 92 Z M60 93 C66 84 73 88 68 92 Z" fill="#FFC83D"/>`;
+    // Christmas: a shiny red bauble
+    case 'boule': return `<path d="M60 84 q-4 -4 0 -6 q4 2 0 6" stroke="#C9A227" stroke-width="1.6" fill="none"/><rect x="55" y="88" width="10" height="6" rx="1.5" fill="#E0A21B"/><circle cx="60" cy="106" r="13" fill="#D62839"/><path d="M47.5 103 Q60 99 72.5 103 L72.6 108 Q60 104 47.4 108 Z" fill="#FFC83D" opacity=".9"/><circle cx="53" cy="112" r="1.6" fill="#fff" opacity=".8"/><circle cx="66" cy="113" r="1.4" fill="#fff" opacity=".8"/><ellipse cx="54.5" cy="99" rx="4" ry="2.6" fill="#fff" opacity=".55" transform="rotate(-30 54.5 99)"/>`;
+    // Christmas: a tiny snowman with a scarf
+    case 'bonhomme': return `<circle cx="60" cy="108" r="10.5" fill="#fff" stroke="#D5E6F2" stroke-width="1.4"/><circle cx="60" cy="93" r="7.5" fill="#fff" stroke="#D5E6F2" stroke-width="1.4"/><rect x="54" y="82" width="12" height="4" rx="1" fill="#2E2B3A"/><rect x="56" y="76" width="8" height="7" rx="1" fill="#2E2B3A"/><circle cx="57.5" cy="92" r="1.1" fill="#2E2B3A"/><circle cx="62.5" cy="92" r="1.1" fill="#2E2B3A"/><path d="M60 94.5 L66 96 L60 96.5 Z" fill="#FF8A1F"/><path d="M52.5 99 Q60 102 67.5 99 L67.5 102 Q60 105 52.5 102 Z" fill="#D62839"/><rect x="62" y="101" width="3.5" height="8" rx="1.2" fill="#D62839"/><circle cx="60" cy="106" r="1.1" fill="#2E2B3A"/><circle cx="60" cy="111" r="1.1" fill="#2E2B3A"/>`;
+    // Christmas: a gingerbread man with icing
+    case 'biscuit': return `<g fill="#C47A3F"><circle cx="60" cy="90" r="7"/><rect x="52" y="95" width="16" height="15" rx="6"/><rect x="43" y="96" width="12" height="6.5" rx="3.2" transform="rotate(-18 49 99)"/><rect x="65" y="96" width="12" height="6.5" rx="3.2" transform="rotate(18 71 99)"/><rect x="51" y="106" width="7" height="12" rx="3.4" transform="rotate(14 54.5 112)"/><rect x="62" y="106" width="7" height="12" rx="3.4" transform="rotate(-14 65.5 112)"/></g><circle cx="57.6" cy="89" r="1.1" fill="#3a2010"/><circle cx="62.4" cy="89" r="1.1" fill="#3a2010"/><path d="M57 92.4 Q60 94.6 63 92.4" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="60" cy="99" r="1.5" fill="#E63946"/><circle cx="60" cy="104" r="1.5" fill="#2FA866"/><path d="M45 97 q1.5 1.5 3 0 q1.5 -1.5 3 0 M69 97 q1.5 1.5 3 0 q1.5 -1.5 3 0" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>`;
+    // Christmas: a red stocking with a white cuff
+    case 'chaussette': return `<path d="M51 95 H67 V107 Q67 117 57 117 H47 Q42 117 42 112 Q42 107 47.5 107 H51 Z" fill="#D62839"/><path d="M47 110 h3 M55 102 h3 M60 110 h3" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".7"/><rect x="49" y="89" width="20" height="8" rx="3.5" fill="#fff"/><circle cx="52" cy="91" r="2.2" fill="#F0F4F8"/><circle cx="66" cy="94" r="2.2" fill="#F0F4F8"/><path d="${starPath(63, 108, 3)}" fill="#FFC83D"/>`;
     case 'glace': return `<path d="M51 96 L69 96 L60 117 Z" fill="#E3A857"/><path d="M53 99 L67 99 M55 104 L65 104" stroke="#C98B3E" stroke-width="1.2"/><circle cx="55" cy="93" r="6.5" fill="#FF8FB1"/><circle cx="65" cy="93" r="6.5" fill="#7FE0C3"/><circle cx="60" cy="86" r="6.5" fill="#FFE08A"/><circle cx="60" cy="80.5" r="2.4" fill="#E63946"/>`;
     case 'tasse': return `<rect x="50" y="98" width="20" height="18" rx="4" fill="#4D7CFE"/><path d="M70 102 Q77 102 77 107 Q77 112 70 112" stroke="#4D7CFE" stroke-width="3.2" fill="none"/><rect x="50" y="98" width="20" height="4" rx="2" fill="#fff" opacity=".35"/><g class="a-steam"><path d="M56 94 q-3 -4 0 -8 q3 -4 0 -8 M64 94 q-3 -4 0 -8 q3 -4 0 -8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".85"/></g>`;
   }
@@ -931,6 +1021,16 @@ function avatarSVG(input) {
     body += `<rect x="53" y="${cy + Ry - 9}" width="14" height="16" rx="6" fill="${shade(skin, -.18)}"/>`;
   } else {
     body += `<ellipse cx="60" cy="114" rx="38" ry="30" fill="${U('s')}"/>`;
+  }
+  if (a.acc === 'pull') {
+    const top = human ? cy + Ry + 2 : 86, bx = human ? g.bodyRx : 38, bcy = human ? cy + Ry + 36 : 114, bry = human ? 34 : 30;
+    defs += `<clipPath id="${id}body"><ellipse cx="60" cy="${bcy}" rx="${bx}" ry="${bry}"/></clipPath>`;
+    let zig = `M${60-bx} ${top+14}`;
+    for (let i = 1; i <= 10; i++) zig += ` L${(60 - bx + bx * .2 * (i - .5)).toFixed(1)} ${top+8} L${(60 - bx + bx * .2 * i).toFixed(1)} ${top+14}`;
+    let dots = '';
+    for (let i = 0; i < 9; i++) dots += `<circle cx="${(60 - bx + bx * .22 * (i + .5)).toFixed(1)}" cy="${top+22}" r="1.6" fill="#fff"/>`;
+    const flake = (x, y) => `<path d="M${x-3.5} ${y} h7 M${x} ${y-3.5} v7 M${x-2.5} ${y-2.5} l5 5 M${x+2.5} ${y-2.5} l-5 5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>`;
+    body += `<g clip-path="url(#${id}body)"><ellipse cx="60" cy="${bcy}" rx="${bx}" ry="${bry}" fill="#C8102E"/><rect x="${60-bx}" y="${top+5}" width="${2*bx}" height="12" fill="#1E7A4C"/><path d="${zig}" stroke="#fff" stroke-width="2" fill="none" stroke-linejoin="round"/>${dots}${flake(48, top + 31)}${flake(72, top + 31)}<rect x="${60-bx}" y="${top-2}" width="${2*bx}" height="5" fill="#1E7A4C"/></g>`;
   }
   body += neckAccSVG(a.acc, ny, W);
   hold += holdAccSVG(a.acc);
@@ -983,7 +1083,7 @@ function avatarSVG(input) {
       head += mouthCat(a.emo);
       head += `<path d="M46 66 L34 64 M46 69 L34 70 M74 66 L86 64 M74 69 L86 70" stroke="${shade(c, -.45)}" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>`;
     }
-    if (a.glasses !== 'aucune') head += glassesSVG(a.glasses, 49, 71, 54, 1, 26);
+    if (a.glasses !== 'aucune') head += glassesSVG(a.glasses, 49, 71, 54, 1, 26, dog ? 63.5 : 64.5);
     if (a.hat !== 'aucun') head += hatSVG(a.hat, 60, 41, 33, 20);
   }
 
@@ -1491,7 +1591,24 @@ async function run(promise, okMessage) {
   catch (e) { console.error(e); toast(errorText(e)); return undefined; }
 }
 // ================= Render =================
-function render() { renderWho(); renderFamily(); renderBanner(); renderMain(); renderAccounts(); }
+function render() { applyXmas(); renderWho(); renderFamily(); renderBanner(); renderMain(); renderAccounts(); }
+// Christmas skin: on by itself in season, unless switched off on this device
+function applyXmas() {
+  const on = XMAS_SEASON && !DEV.xmasOff, root = document.documentElement;
+  if (root.classList.contains('xmas') === on && (!on || $('.band .snow'))) return;
+  root.classList.toggle('xmas', on);
+  $('.band .snow')?.remove();
+  const tag = $('.tag');
+  if (tag) tag.textContent = on ? 'Joyeux Noël à toute la famille' : 'Les envies de toute la famille';
+  if (!on) return;
+  const snow = document.createElement('div');
+  snow.className = 'snow'; snow.setAttribute('aria-hidden', 'true');
+  snow.innerHTML = Array.from({ length: 26 }, () => {
+    const sz = 2 + Math.random() * 3.5;
+    return `<i style="--x:${(Math.random() * 100).toFixed(1)}%;--s:${sz.toFixed(1)}px;--o:${(.45 + Math.random() * .5).toFixed(2)};--t:${(6 + Math.random() * 7).toFixed(1)}s;--d:-${(Math.random() * 12).toFixed(1)}s;--dx:${(Math.random() * 60 - 30).toFixed(0)}px"></i>`;
+  }).join('');
+  $('.band').prepend(snow);
+}
 const LOCK = `<svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;
 const svgI = d => `<svg class="bi" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const GLOBE = svgI('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z"/>');
@@ -1516,7 +1633,8 @@ function renderWho() {
   if (!v) { box.innerHTML = ''; return; }
   const debts = myDebts(), due = debts.filter(d => !d.back).length;
   const acc = debts.length ? `<button class="acc-btn" data-act="accounts" aria-label="Les comptes des cadeaux à plusieurs${due ? ` : ${due} en attente` : ''}">💶<span>Comptes</span>${due ? `<b>${due}</b>` : ''}</button>` : '';
-  box.innerHTML = acc + `<button class="invite" data-act="copy-invite" title="Envoyer le lien et le code famille"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Inviter la famille</span></button>`;
+  const inst = isStandalone() ? '' : `<button class="invite inst" data-act="install-help" title="Mettre KDO sur l'écran d'accueil ou le bureau"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg><span>Installer</span></button>`;
+  box.innerHTML = acc + inst + `<button class="invite" data-act="copy-invite" title="Envoyer le lien et le code famille"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Inviter la famille</span></button>`;
 }
 
 // ---- One row for everyone: tap to open their list; a colored ring means a story to watch ----
@@ -1544,8 +1662,56 @@ function renderFamily() {
 let installEvt = null;
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+// The invite link carries the family code, so opening it goes straight to "Qui es-tu ?"
+function inviteLink() {
+  return `${location.origin}${location.pathname.replace(/index\.html$/, '')}?famille=${encodeURIComponent(DEV.code || '')}`;
+}
 function inviteText() {
-  return `Rejoins notre liste de cadeaux KDO : ${location.origin}${location.pathname.replace(/index\.html$/, '')}\nCode famille : ${DEV.code}`;
+  return `Rejoins notre liste de cadeaux KDO 🎁 : ${inviteLink()}\n(Code famille, si on te le demande : ${DEV.code})`;
+}
+// ---- Installing KDO as an app: one tap where the browser allows it, otherwise the steps for this device ----
+function deviceOf() {
+  const ua = navigator.userAgent;
+  const ios = /iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const android = /android/i.test(ua), samsung = /SamsungBrowser/i.test(ua), firefox = /Firefox|FxiOS/i.test(ua);
+  const edge = /Edg(e|A|iOS)?\//i.test(ua), chrome = /Chrome|CriOS/i.test(ua) && !edge && !samsung;
+  if (ios) return { id: 'ios', label: isIPad() ? 'iPad' : 'iPhone', safari: !chrome && !edge && !firefox };
+  if (android) return { id: 'android', label: 'Android', browser: samsung ? 'samsung' : firefox ? 'firefox' : 'chrome' };
+  if (/Windows/i.test(ua)) return { id: 'windows', label: 'Windows', browser: edge ? 'edge' : firefox ? 'firefox' : 'chrome' };
+  if (/Macintosh/i.test(ua)) return { id: 'mac', label: 'Mac', browser: edge ? 'edge' : firefox ? 'firefox' : chrome ? 'chrome' : 'safari' };
+  return { id: 'other', label: 'cet ordinateur', browser: edge ? 'edge' : firefox ? 'firefox' : 'chrome' };
+}
+const isIPad = () => /ipad/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const SHARE_ICON = `<svg class="si" viewBox="0 0 24 24" aria-label="Partager"><path d="M12 15V3M7 8l5-5 5 5M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/></svg>`;
+const INSTALL_STEPS = {
+  ios: ['Ouvre KDO dans <b>Safari</b> (sur iPhone, Chrome marche aussi).', `Touche le bouton <b>Partager</b> ${SHARE_ICON} (en bas dans Safari, en haut à droite dans Chrome).`, 'Fais défiler et touche <b>« Sur l\'écran d\'accueil »</b>.', 'Touche <b>Ajouter</b> : l\'icône KDO apparaît avec tes applis.'],
+  android: { chrome: ['Ouvre KDO dans <b>Chrome</b>.', 'Touche le menu <b>⋮</b> en haut à droite.', 'Touche <b>« Installer l\'application »</b> (ou « Ajouter à l\'écran d\'accueil »).', 'Confirme : l\'icône KDO apparaît avec tes applis.'],
+    samsung: ['Ouvre KDO dans <b>Samsung Internet</b>.', 'Touche le menu <b>≡</b> en bas à droite.', 'Touche <b>« Ajouter la page à »</b>, puis <b>« Écran d\'accueil »</b>.'],
+    firefox: ['Ouvre KDO dans <b>Firefox</b>.', 'Touche le menu <b>⋮</b>.', 'Touche <b>« Installer »</b> (ou « Ajouter à l\'écran d\'accueil »).'] },
+  windows: { edge: ['Ouvre KDO dans <b>Edge</b>.', 'Clique sur le menu <b>…</b> en haut à droite, puis <b>Applications</b>.', 'Clique sur <b>« Installer KDO »</b>. KDO s\'ouvre dans sa propre fenêtre, avec une icône sur le bureau et dans le menu Démarrer.'],
+    chrome: ['Ouvre KDO dans <b>Chrome</b>.', 'Clique sur l\'icône <b>d\'installation</b> au bout de la barre d\'adresse (un petit écran avec une flèche).', 'Sinon : menu <b>⋮</b>, puis <b>« Caster, enregistrer et partager »</b>, puis <b>« Installer la page en tant qu\'application »</b>.', 'Clique sur <b>Installer</b> : KDO a sa fenêtre et son icône dans le menu Démarrer.'],
+    firefox: ['Firefox ne sait pas installer d\'appli web sur ordinateur.', 'Ouvre KDO dans <b>Edge</b> ou <b>Chrome</b>, puis suis les étapes pour ce navigateur.'] },
+  mac: { safari: ['Ouvre KDO dans <b>Safari</b>.', 'Dans la barre de menus, clique sur <b>Fichier</b>, puis <b>« Ajouter au Dock »</b>.', 'Clique sur <b>Ajouter</b> : KDO est dans le Dock et dans le Launchpad.'],
+    chrome: ['Ouvre KDO dans <b>Chrome</b>.', 'Clique sur l\'icône <b>d\'installation</b> au bout de la barre d\'adresse, ou menu <b>⋮</b> → <b>« Caster, enregistrer et partager »</b> → <b>« Installer la page en tant qu\'application »</b>.'],
+    edge: ['Ouvre KDO dans <b>Edge</b>.', 'Menu <b>…</b> → <b>Applications</b> → <b>« Installer KDO »</b>.'],
+    firefox: ['Firefox ne sait pas installer d\'appli web.', 'Ouvre KDO dans <b>Safari</b> ou <b>Chrome</b>, puis suis les étapes pour ce navigateur.'] },
+};
+function stepsFor(d) {
+  const set = INSTALL_STEPS[d.id === 'other' ? 'windows' : d.id];
+  return Array.isArray(set) ? set : set[d.browser] || set.chrome || set.safari;
+}
+const stepsHTML = list => `<ol class="steps">${list.map(x => `<li>${x}</li>`).join('')}</ol>`;
+function openInstall() {
+  const d = deviceOf();
+  const others = [['iPhone ou iPad', INSTALL_STEPS.ios], ['Android (Chrome)', INSTALL_STEPS.android.chrome], ['Android (Samsung Internet)', INSTALL_STEPS.android.samsung],
+    ['Ordinateur Windows (Edge)', INSTALL_STEPS.windows.edge], ['Ordinateur Windows (Chrome)', INSTALL_STEPS.windows.chrome], ['Mac (Safari)', INSTALL_STEPS.mac.safari]];
+  showModal(`<div id="instw"><h2>Installer KDO</h2>
+    <p class="hint intro">Une icône KDO sur ton écran d'accueil ou ton bureau, qui s'ouvre comme une vraie appli, en plein écran. Rien à télécharger dans une boutique.</p>
+    ${installEvt ? `<button class="btn big-inst" data-act="install">📲 Installer maintenant</button><p class="hint">Ton navigateur s'en occupe en un clic.</p>`
+      : `<h3 class="sec">Sur ${esc(d.label)}</h3>${stepsHTML(stepsFor(d))}`}
+    ${d.id === 'ios' && !d.safari ? '<p class="hint">Si tu ne trouves pas « Sur l\'écran d\'accueil », ouvre ce lien dans Safari.</p>' : ''}
+    <details class="other-dev"><summary>Sur un autre appareil</summary>${others.map(([t, l]) => `<h4>${t}</h4>${stepsHTML(l)}`).join('')}</details>
+    <div class="m-foot"><button class="btn ghost" data-act="copy-link">Copier le lien de KDO</button><span class="sp"></span><button class="btn" data-act="close">Fermer</button></div></div>`);
 }
 function renderBanner() {
   const b = $('#banner');
@@ -1978,6 +2144,7 @@ function openProfile(flow, id) {
     <div id="pbody"></div>
     ${pd.self ? '' : '<div id="pparents"></div>'}
     ${pd.self && flow === 'edit' ? `<div id="pnotif">${notifHTML()}</div>` : ''}
+    ${pd.self && flow === 'edit' && XMAS_SEASON ? `<div class="field xmas-field"><button class="switch ${DEV.xmasOff ? '' : 'on'}" data-act="xmas-toggle" role="switch" aria-checked="${!DEV.xmasOff}"><span class="knob" aria-hidden="true"></span><span>Ambiance de Noël sur cet appareil</span></button></div>` : ''}
     <div class="m-foot">${canDelete ? `<button class="btn danger" data-act="pdelete">Supprimer le profil</button>` : ''}${pd.self && flow === 'edit' ? '<button class="btn danger" data-act="pchangepin">Changer mon code</button><button class="btn danger" data-act="logout">Me déconnecter</button>' : ''}<span class="sp"></span>${pd.lock ? '<button class="btn ghost" data-act="towho">Retour</button>' : '<button class="btn ghost" data-act="close">Annuler</button>'}<button class="btn" data-act="psave">${flow === 'onboard' ? 'Suivant' : 'Enregistrer'}</button></div>`, pd.lock);
   refreshProfile();
   refreshParents();
@@ -2909,7 +3076,8 @@ addEventListener('resize', sizeCanvas); window.visualViewport?.addEventListener(
 function burst(x, y, n = 80) {
   if (reduceMotion.matches) return;
   const cs = getComputedStyle(document.documentElement);
-  const cols = ['--brand', '--sun', '--mint', '--sky', '--grape'].map(v => cs.getPropertyValue(v).trim() || '#FF3D6E');
+  const cols = document.documentElement.classList.contains('xmas') ? ['#D62839', '#1E8C4E', '#FFC83D', '#FFFFFF', '#DB2058']
+    : ['--brand', '--sun', '--mint', '--sky', '--grape'].map(v => cs.getPropertyValue(v).trim() || '#FF3D6E');
   for (let i = 0; i < n; i++) parts.push({ x, y, vx: (Math.random() - .5) * 12, vy: -Math.random() * 11 - 3, r: Math.random() * 6.28, vr: (Math.random() - .5) * .4, w: 6 + Math.random() * 6, h: 4 + Math.random() * 5, c: cols[i % cols.length], life: 0, round: Math.random() < .3 });
   if (!running) { running = true; requestAnimationFrame(tick); }
 }
@@ -2987,6 +3155,12 @@ document.addEventListener('click', e => {
       const { kind, id: did } = pf; closeModal(); run(backend.setPay(DEV.fid, kind, did, null), 'Partage des frais retiré'); break;
     }
     case 'accounts': openAccounts(); break;
+    case 'xmas-toggle': {
+      DEV.xmasOff = !DEV.xmasOff; saveDevice(); applyXmas();
+      el.classList.toggle('on', !DEV.xmasOff); el.setAttribute('aria-checked', String(!DEV.xmasOff));
+      if (!DEV.xmasOff) { const r = el.getBoundingClientRect(); burst(r.left + 30, r.top, 50); }
+      break;
+    }
     case 'prop-delete': {
       if (!el.classList.contains('armed')) { el.classList.add('armed'); el.textContent = 'Confirmer'; break; }
       run(backend.deleteProposal(DEV.fid, id), 'Proposition supprimée'); break;
@@ -3024,7 +3198,13 @@ document.addEventListener('click', e => {
     case 'story-post': postStory(el); break;
     case 'hide-invite': DEV.inviteHidden = true; saveDevice(); renderBanner(); break;
     case 'hide-install': DEV.installHidden = true; saveDevice(); renderBanner(); break;
-    case 'install': if (installEvt) { installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; renderBanner(); }); } break;
+    case 'install': if (installEvt) { const ev = installEvt; ev.prompt(); ev.userChoice.then(c => { if (c?.outcome === 'accepted') { closeModal(); toast('KDO est installé 🎉'); } }).finally(() => { installEvt = null; render(); }); } else openInstall(); break;
+    case 'install-help': if (installEvt) { const ev = installEvt; ev.prompt(); ev.userChoice.then(c => { if (c?.outcome === 'accepted') toast('KDO est installé 🎉'); }).finally(() => { installEvt = null; render(); }); } else openInstall(); break;
+    case 'copy-link': {
+      const link = DEV.code ? inviteLink() : location.origin + location.pathname.replace(/index\.html$/, '');
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(link).then(() => toast('Lien copié'), () => toast(link)); else toast(link);
+      break;
+    }
     case 'copy-invite': {
       const text = inviteText();
       const copy = () => {
@@ -3188,7 +3368,7 @@ document.addEventListener('keydown', e => {
   }
 });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; renderBanner(); });
-addEventListener('appinstalled', () => { installEvt = null; renderBanner(); });
+addEventListener('appinstalled', () => { installEvt = null; render(); });
 
 // ================= Start =================
 async function boot() {
@@ -3198,6 +3378,12 @@ async function boot() {
     console.error(e);
     showModal(`<div class="fam-intro">${GIFT}<h2>Pas de connexion</h2><p class="hint">KDO n'arrive pas à joindre sa base de données. Vérifie ta connexion internet, puis réessaie.</p><button class="btn" data-act="reload">Réessayer</button></div>`, true);
     return;
+  }
+  // Opened from an invite link: the family code comes with it
+  const linkCode = (new URLSearchParams(location.search).get('famille') || '').trim().toUpperCase().replace(/\s+/g, '');
+  if (linkCode) {
+    try { const u = new URL(location.href); u.searchParams.delete('famille'); history.replaceState(null, '', u.pathname + u.search + u.hash); } catch (e) {}
+    if (!DEV.fid && linkCode.length >= 6) { DEV.pendingCode = linkCode; saveDevice(); openFamily(); setTimeout(() => $('[data-act=fsave]')?.click(), 60); return; }
   }
   if (!DEV.fid) { openFamily(); return; }
   if (DEV.newFamily) { openProfile('onboard'); return; }

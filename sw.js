@@ -1,6 +1,6 @@
 // KDO service worker: lets the app open like an installed app, and keeps it up to date.
 // Network first: whenever a new version is published, everyone gets it the next time they open KDO.
-const CACHE = 'kdo-shell-v2';
+const CACHE = 'kdo-shell-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
